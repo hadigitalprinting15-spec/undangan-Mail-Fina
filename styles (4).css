@@ -1,0 +1,66 @@
+.opening{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+background:linear-gradient(rgba(0,0,0,0.55),rgba(0,0,0,0.55)),
+url("https://i.pinimg.com/1200x/be/f4/af/bef4af491777d22bff85e2433d72d841.jpg") center/cover no-repeat;
+
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+color:white;
+z-index:9999;
+}
+
+.opening-content{
+animation:fadeUp 1.5s ease;
+}
+
+.judul{
+letter-spacing:3px;
+font-size:18px;
+}
+
+.nama{
+font-size:50px;
+font-family:serif;
+margin:10px 0;
+}
+
+.guest{
+font-size:18px;
+margin:10px 0;
+}
+
+.btn-open{
+margin-top:20px;
+padding:12px 30px;
+border:none;
+background:#c9a46c;
+color:white;
+font-size:16px;
+border-radius:30px;
+cursor:pointer;
+transition:0.3s;
+}
+
+.btn-open:hover{
+background:url("https://i.pinimg.com/1200x/be/f4/af/bef4af491777d22bff85e2433d72d841.jpg") center/cover no-repeat;
+}
+
+@keyframes fadeUp{
+
+from{
+opacity:0;
+transform:translateY(30px);
+}
+
+to{
+opacity:1;
+transform:translateY(0);
+}
+
+}
